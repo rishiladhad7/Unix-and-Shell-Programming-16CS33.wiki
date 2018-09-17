@@ -1,1 +1,1 @@
-#Command name: nc.openbsd
+# Command name: nc.openbsd
